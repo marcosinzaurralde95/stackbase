@@ -1,4 +1,4 @@
-﻿node_modules/
+node_modules/
 dist/
 .next/
 .turbo/
@@ -6,4 +6,3 @@ coverage/
 .env
 .env.local
 *.local
-fix-stackbase.ps1

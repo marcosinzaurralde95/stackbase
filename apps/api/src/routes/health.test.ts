@@ -1,5 +1,5 @@
-import { healthResponseSchema } from "@stackbase/shared";
 import { describe, expect, it } from "vitest";
+import { healthResponseSchema } from "@stackbase/shared";
 
 describe("healthResponseSchema", () => {
   it("acepta un payload válido", () => {
